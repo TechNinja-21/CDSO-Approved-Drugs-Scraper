@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+pandas
+selenium
+httpx
+aiohttp
+fake-useragent
+parsel
+playwright
